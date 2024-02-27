@@ -1,6 +1,6 @@
 # MemoryPool
 /*
-Made by Adrian Loteanu - adrianloteanu@yaoo.com
+Made by Adrian Loteanu - adrianloteanu@yahoo.com
 All copy rights reserved.
 */
 
