@@ -1,21 +1,15 @@
 # MemoryPool
 /*
 Made by Adrian Loteanu - adrianloteanu@yahoo.com
-All copy rights reserved.
 */
 
-This application contains an implementation of a MemoryPool as per the requirement below:
+This application contains an implementation of a thread safe MemoryPool as per the requirement below:
 
 Thread Safe Thread Pool  
 
-Implement a thread pool that returns/frees only one type of object, and make it thread safe.  
+The memory pool returns/frees only one type of object, and is thread safe.  
 
 template <class ELEM_TYPE> class MemoryPool { ELEM_TYPE* alloc(); void free(ELEM_TYPE*) }  
-
-Your goal is to make it production ready with testing, benchmarking etc. Using Google Test or Google Benchmark is a plus.  
-
-Submission: Please send us a link to your GitHub repo with the code. If you include tests, please include a brief README on how to run them. 
-Any other documentation that you would like to submit is welcome.  Duration: We recommend spending 2-3 hours on this problem. 
 
 The main function contains a series of tests. Run the applicaiton in a console to run those tests. (MemoryPool.exe)
 
