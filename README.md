@@ -87,3 +87,8 @@ TYPE* address_of_type_element = mp->alloc();
 	 #5 - Final notes:
 		Memory regions are returnet with random data within them (similar to malloc). The functionality can easily be made to zero the given memory if desired.
 		Someone malitious may cal "delete" on one of the returned pointers from alloc(). This may cause the program to crash. 
+
+
+## License
+
+This project is shared under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
